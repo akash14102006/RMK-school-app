@@ -44,7 +44,7 @@ export const SciencePassportScreen: React.FC<SciencePassportScreenProps> = ({
 
   return (
     <View style={styles.container}>
-      <StatusBar style="dark" translucent backgroundColor="transparent" />
+      <StatusBar style="dark" />
 
       <ScreenHeader
         title={isTamil ? 'அறிவியல் கடவுச்சீட்டு' : 'Science Passport'}

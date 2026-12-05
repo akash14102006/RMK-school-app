@@ -83,7 +83,7 @@ export default function FunFactsScreen() {
   if (showFirstTime) {
     return (
       <View style={[styles.container, { paddingTop: insets.top }]}>
-        <StatusBar style="dark" translucent backgroundColor="transparent" />
+        <StatusBar style="dark" />
         <View style={styles.firstTimeContainer}>
           <View style={styles.firstTimeIcon}>
             <Text style={{ fontSize: 48 }}>🔬</Text>
@@ -595,7 +595,7 @@ export default function FunFactsScreen() {
   // ═══════════════════════════════════════════════════════════════════
   return (
     <View style={styles.container}>
-      <StatusBar style="dark" translucent backgroundColor="transparent" />
+      <StatusBar style="dark" />
       {renderHeader()}
 
       {viewMode === 'home' && renderHome()}

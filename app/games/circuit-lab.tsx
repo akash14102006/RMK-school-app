@@ -116,7 +116,7 @@ export default function CircuitLabGameRoute() {
 
   return (
     <View style={styles.container}>
-      <StatusBar style="dark" translucent backgroundColor="transparent" />
+      <StatusBar style="dark" />
 
       {/* Game Header */}
       <GameHeader

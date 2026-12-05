@@ -39,7 +39,7 @@ export const RiddleResultScreen: React.FC<RiddleResultScreenProps> = ({
   if (!result) {
     return (
       <View style={styles.container}>
-        <StatusBar style="dark" translucent backgroundColor="transparent" />
+        <StatusBar style="dark" />
         <RiddleResultHeader
           title={t.resultsHeaderTitle}
           onBack={onBackToRiddles}
@@ -66,7 +66,7 @@ export const RiddleResultScreen: React.FC<RiddleResultScreenProps> = ({
 
   return (
     <View style={styles.container}>
-      <StatusBar style="dark" translucent backgroundColor="transparent" />
+      <StatusBar style="dark" />
 
       {/* Header */}
       <RiddleResultHeader

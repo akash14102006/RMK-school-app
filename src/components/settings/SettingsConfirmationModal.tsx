@@ -88,7 +88,7 @@ const styles = StyleSheet.create({
     padding: theme.spacing.lg,
   },
   backdrop: {
-    ...StyleSheet.absoluteFillObject,
+    ...StyleSheet.absoluteFill,
   },
   dialog: {
     width: '100%',

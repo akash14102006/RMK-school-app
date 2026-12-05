@@ -225,7 +225,7 @@ const styles = StyleSheet.create({
     shadowRadius: 3,
   },
   orbitContainer: {
-    ...StyleSheet.absoluteFillObject,
+    ...StyleSheet.absoluteFill,
     justifyContent: 'center',
     alignItems: 'center',
   },

@@ -20,7 +20,7 @@ export default function EscapeRoomBoundary() {
 
   return (
     <View style={styles.container}>
-      <StatusBar style="dark" translucent backgroundColor="transparent" />
+      <StatusBar style="dark" />
       <ActivityIndicator size="large" color={theme.colors.actionPrimary} />
       <Text style={styles.label}>Escape Room</Text>
     </View>

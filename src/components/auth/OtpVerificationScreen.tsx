@@ -160,7 +160,7 @@ export const OtpVerificationScreen: React.FC<OtpVerificationScreenProps> = ({
 
   return (
     <View style={styles.container}>
-      <StatusBar style="dark" translucent backgroundColor="transparent" />
+      <StatusBar style="dark" />
 
       <KeyboardAvoidingView
         style={styles.keyboardContainer}

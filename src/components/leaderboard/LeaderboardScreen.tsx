@@ -52,7 +52,7 @@ export const LeaderboardScreen: React.FC<LeaderboardScreenProps> = ({
   if (isLoading || !data) {
     return (
       <View style={styles.container}>
-        <StatusBar style="dark" translucent backgroundColor="transparent" />
+        <StatusBar style="dark" />
         <ScreenHeader title={t.title} language={language} onBack={onBack} />
         <LoadingState rows={4} />
       </View>
@@ -71,7 +71,7 @@ export const LeaderboardScreen: React.FC<LeaderboardScreenProps> = ({
 
   return (
     <View style={styles.container}>
-      <StatusBar style="dark" translucent backgroundColor="transparent" />
+      <StatusBar style="dark" />
       <ScreenHeader title={t.title} language={language} onBack={onBack} />
 
       {/* Segments */}

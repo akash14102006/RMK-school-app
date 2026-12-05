@@ -91,7 +91,7 @@ export const CelebrationOverlay: React.FC<CelebrationOverlayProps> = ({
 
 const styles = StyleSheet.create({
   container: {
-    ...StyleSheet.absoluteFillObject,
+    ...StyleSheet.absoluteFill,
     zIndex: 2000,
     elevation: 2000,
   },

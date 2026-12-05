@@ -23,7 +23,7 @@ export default function PrivacyScreen() {
 
   return (
     <View style={styles.container}>
-      <StatusBar style="dark" translucent backgroundColor="transparent" />
+      <StatusBar style="dark" />
 
       {/* Top Header */}
       <View

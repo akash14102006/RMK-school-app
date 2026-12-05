@@ -55,7 +55,7 @@ export const RiddleQuizScreen: React.FC<RiddleQuizScreenProps> = ({
   if (!engine.currentRiddle || engine.totalCount === 0) {
     return (
       <View style={styles.container}>
-        <StatusBar style="dark" translucent backgroundColor="transparent" />
+        <StatusBar style="dark" />
         <RiddleQuizHeader
           title={t.headerTitle}
           points={engine.baseCoinBalance}
@@ -91,7 +91,7 @@ export const RiddleQuizScreen: React.FC<RiddleQuizScreenProps> = ({
 
   return (
     <View style={styles.container}>
-      <StatusBar style="dark" translucent backgroundColor="transparent" />
+      <StatusBar style="dark" />
 
       {/* 1. Top Header */}
       <RiddleQuizHeader

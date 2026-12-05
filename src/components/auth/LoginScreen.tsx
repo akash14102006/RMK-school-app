@@ -136,7 +136,7 @@ export const LoginScreen: React.FC<LoginScreenProps> = ({
 
   return (
     <View style={styles.container}>
-      <StatusBar style="dark" translucent backgroundColor="transparent" />
+      <StatusBar style="dark" />
 
       {/* Ambient Science Background */}
       <ScienceBackdrop isReduceMotion={isReduceMotion} />

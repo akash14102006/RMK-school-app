@@ -66,7 +66,7 @@ export const NotificationPreferencesScreen: React.FC<NotificationPreferencesScre
 
   return (
     <View style={styles.container}>
-      <StatusBar style="dark" translucent backgroundColor="transparent" />
+      <StatusBar style="dark" />
       <ScreenHeader title={t.title} language={language} onBack={onBack} subtitle={t.subtitle} />
 
       {isLoading ? (

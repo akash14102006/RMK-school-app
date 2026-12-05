@@ -84,7 +84,7 @@ export const CreateProfileScreen: React.FC<CreateProfileScreenProps> = ({
 
   return (
     <View style={styles.container}>
-      <StatusBar style="dark" translucent backgroundColor="transparent" />
+      <StatusBar style="dark" />
 
       <KeyboardAvoidingView
         style={styles.keyboardContainer}

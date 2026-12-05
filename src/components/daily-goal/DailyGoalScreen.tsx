@@ -111,7 +111,7 @@ export const DailyGoalScreen: React.FC<DailyGoalScreenProps> = ({
   if (displayLoading) {
     return (
       <View style={styles.container}>
-        <StatusBar style="dark" translucent backgroundColor="transparent" />
+        <StatusBar style="dark" />
         <View style={styles.loadingContainer}>
           <Text style={styles.loadingText}>{t.loading}</Text>
         </View>
@@ -122,7 +122,7 @@ export const DailyGoalScreen: React.FC<DailyGoalScreenProps> = ({
   if (!displayGoal) {
     return (
       <View style={styles.container}>
-        <StatusBar style="dark" translucent backgroundColor="transparent" />
+        <StatusBar style="dark" />
         <View style={styles.emptyContainer}>
           <Text style={styles.emptyIcon}>🎯</Text>
           <Text style={styles.emptyTitle}>{t.emptyTitle}</Text>
@@ -145,7 +145,7 @@ export const DailyGoalScreen: React.FC<DailyGoalScreenProps> = ({
 
   return (
     <View style={styles.container}>
-      <StatusBar style="dark" translucent backgroundColor="transparent" />
+      <StatusBar style="dark" />
 
       <ScrollView
         style={styles.scrollView}

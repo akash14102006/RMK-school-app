@@ -220,7 +220,7 @@ const styles = StyleSheet.create({
     padding: theme.spacing.lg,
   },
   backdropTouch: {
-    ...StyleSheet.absoluteFillObject,
+    ...StyleSheet.absoluteFill,
   },
   dialogContainer: {
     width: '100%',

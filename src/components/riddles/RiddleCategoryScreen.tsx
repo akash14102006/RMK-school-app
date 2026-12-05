@@ -48,7 +48,7 @@ export const RiddleCategoryScreen: React.FC<RiddleCategoryScreenProps> = ({
 
   return (
     <View style={styles.container}>
-      <StatusBar style="dark" translucent backgroundColor="transparent" />
+      <StatusBar style="dark" />
 
       {/* 1. Header */}
       <RiddleHeader

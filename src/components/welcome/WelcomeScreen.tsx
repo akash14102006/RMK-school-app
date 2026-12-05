@@ -172,7 +172,7 @@ export const WelcomeScreen: React.FC<WelcomeScreenProps> = ({
 
   return (
     <View style={styles.container}>
-      <StatusBar style="dark" translucent backgroundColor="transparent" />
+      <StatusBar style="dark" />
 
       {/* Refined Scientific Ambient Background */}
       <ScienceBackdrop isReduceMotion={isReduceMotion} variant="light" />

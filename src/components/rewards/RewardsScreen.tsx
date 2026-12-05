@@ -55,7 +55,7 @@ export const RewardsScreen: React.FC<RewardsScreenProps> = ({
   if (isLoading) {
     return (
       <View style={styles.container}>
-        <StatusBar style="dark" translucent backgroundColor="transparent" />
+        <StatusBar style="dark" />
         <ScreenHeader title={rewards.title} language={language} onBack={onBack} />
         <LoadingState rows={4} />
       </View>
@@ -69,7 +69,7 @@ export const RewardsScreen: React.FC<RewardsScreenProps> = ({
 
   return (
     <View style={styles.container}>
-      <StatusBar style="dark" translucent backgroundColor="transparent" />
+      <StatusBar style="dark" />
       <ScreenHeader title={rewards.title} language={language} onBack={onBack} subtitle={rewards.subtitle} />
 
       <ScrollView

@@ -21,7 +21,7 @@ export default function QuizzesBoundary() {
 
   return (
     <View style={styles.container}>
-      <StatusBar style="dark" translucent backgroundColor="transparent" />
+      <StatusBar style="dark" />
 
       <View style={[styles.topBar, { paddingTop: insets.top + 8 }]}>
         <AppBackButton

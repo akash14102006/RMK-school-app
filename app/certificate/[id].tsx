@@ -59,7 +59,7 @@ export default function CertificateDetailPage() {
 
   return (
     <View style={styles.container}>
-      <StatusBar style="dark" translucent backgroundColor="transparent" />
+      <StatusBar style="dark" />
       <ScreenHeader title={t.preview} language={language} onBack={handleBack} />
 
       {isLoading ? (

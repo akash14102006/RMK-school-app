@@ -100,7 +100,7 @@ export const MysteryCasesScreen: React.FC<MysteryCasesScreenProps> = ({ language
 
   return (
     <View style={styles.container}>
-      <StatusBar style="dark" translucent backgroundColor="transparent" />
+      <StatusBar style="dark" />
 
       <View style={[styles.header, { paddingTop: insets.top + theme.spacing.xs }]}>
         <AppBackButton onPress={handleBack} style={styles.backButton} />

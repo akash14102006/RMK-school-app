@@ -214,7 +214,7 @@ export default function QuizEngineScreen() {
   if (!currentQuestion) {
     return (
       <View style={[styles.container, { paddingTop: insets.top, paddingBottom: insets.bottom }]}>
-        <StatusBar style="dark" translucent backgroundColor="transparent" />
+        <StatusBar style="dark" />
         <View style={styles.emptyCard}>
           <Text style={styles.emptyIcon}>⚠️</Text>
           <Text style={styles.emptyTitle}>{t.noQuestionsAvailable}</Text>
@@ -255,7 +255,7 @@ export default function QuizEngineScreen() {
 
   return (
     <View style={styles.container}>
-      <StatusBar style="dark" translucent backgroundColor="transparent" />
+      <StatusBar style="dark" />
 
       {/* 1. Header */}
       <View style={[styles.header, { paddingTop: insets.top + theme.spacing.sm }]}>

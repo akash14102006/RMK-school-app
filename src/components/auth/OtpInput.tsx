@@ -12,8 +12,7 @@ import {
   StyleSheet,
   TouchableOpacity,
   Platform,
-  NativeSyntheticEvent,
-  TextInputKeyPressEventData,
+  TextInputKeyPressEvent,
 } from 'react-native';
 import { theme } from '../../theme';
 
@@ -32,7 +31,7 @@ export const OtpInput: React.FC<OtpInputProps> = ({
   hasError = false,
   disabled = false,
 }) => {
-  const inputRefs = useRef<(TextInput | null)[]>([]);
+  const inputRefs = useRef<(React.ComponentRef<typeof TextInput> | null)[]>([]);
 
   const digits = value.padEnd(length, ' ').slice(0, length).split('');
   const focusedIndex = Math.min(value.length, length - 1);
@@ -71,7 +70,7 @@ export const OtpInput: React.FC<OtpInputProps> = ({
   };
 
   const handleKeyPress = (
-    e: NativeSyntheticEvent<TextInputKeyPressEventData>,
+    e: TextInputKeyPressEvent,
     index: number
   ) => {
     if (e.nativeEvent.key === 'Backspace') {

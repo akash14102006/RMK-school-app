@@ -25,7 +25,7 @@ export default function SafeSciencePage() {
 
   return (
     <View style={styles.container}>
-      <StatusBar style="dark" translucent backgroundColor="transparent" />
+      <StatusBar style="dark" />
 
       <View
         style={[

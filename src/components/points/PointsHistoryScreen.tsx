@@ -102,7 +102,7 @@ export const PointsHistoryScreen: React.FC<PointsHistoryScreenProps> = ({
   if (isLoading) {
     return (
       <View style={styles.container}>
-        <StatusBar style="dark" translucent backgroundColor="transparent" />
+        <StatusBar style="dark" />
         <ScreenHeader title={t.title} language={language} onBack={onBack} />
         <LoadingState rows={4} />
       </View>
@@ -127,7 +127,7 @@ export const PointsHistoryScreen: React.FC<PointsHistoryScreenProps> = ({
 
   return (
     <View style={styles.container}>
-      <StatusBar style="dark" translucent backgroundColor="transparent" />
+      <StatusBar style="dark" />
       <ScreenHeader title={t.title} language={language} onBack={onBack} />
 
       {/* Summary header */}

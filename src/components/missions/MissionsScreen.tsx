@@ -75,7 +75,7 @@ export const MissionsScreen: React.FC<MissionsScreenProps> = ({
   if (isLoading) {
     return (
       <View style={styles.container}>
-        <StatusBar style="dark" translucent backgroundColor="transparent" />
+        <StatusBar style="dark" />
         <ScreenHeader title={t.title} language={language} onBack={onBack} />
         <LoadingState rows={4} />
       </View>
@@ -84,7 +84,7 @@ export const MissionsScreen: React.FC<MissionsScreenProps> = ({
 
   return (
     <View style={styles.container}>
-      <StatusBar style="dark" translucent backgroundColor="transparent" />
+      <StatusBar style="dark" />
       <ScreenHeader title={t.title} language={language} onBack={onBack} />
 
       {/* Segments */}

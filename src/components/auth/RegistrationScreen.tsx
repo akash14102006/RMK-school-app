@@ -129,7 +129,7 @@ export const RegistrationScreen: React.FC<RegistrationScreenProps> = ({
 
   return (
     <View style={styles.container}>
-      <StatusBar style="dark" translucent backgroundColor="transparent" />
+      <StatusBar style="dark" />
 
       <KeyboardAvoidingView
         style={styles.keyboardContainer}

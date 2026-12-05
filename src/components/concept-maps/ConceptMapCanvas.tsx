@@ -52,8 +52,8 @@ export const ConceptMapCanvas: React.FC<ConceptMapCanvasProps> = ({
   const isTamil = language === 'ta';
   const subjectTheme = CONCEPT_SUBJECT_THEMES[map.subject] || CONCEPT_SUBJECT_THEMES.physics;
   const [zoomScale, setZoomScale] = useState<number>(1.0);
-  const verticalScrollRef = useRef<ScrollView>(null);
-  const horizontalScrollRef = useRef<ScrollView>(null);
+  const verticalScrollRef = useRef<React.ComponentRef<typeof ScrollView>>(null);
+  const horizontalScrollRef = useRef<React.ComponentRef<typeof ScrollView>>(null);
 
   // Compute bounding box to ensure canvas fits all nodes with comfortable margin
   const { canvasWidth, canvasHeight, minX, minY } = useMemo(() => {
@@ -445,7 +445,7 @@ const styles = StyleSheet.create({
     backgroundColor: '#F8FAFC',
   },
   gridOverlay: {
-    ...StyleSheet.absoluteFillObject,
+    ...StyleSheet.absoluteFill,
     opacity: 0.25,
   },
 

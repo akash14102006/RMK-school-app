@@ -40,7 +40,7 @@ export const QuizResultScreen: React.FC<QuizResultScreenProps> = ({
   if (!result) {
     return (
       <View style={[styles.container, { paddingTop: insets.top, paddingBottom: insets.bottom }]}>
-        <StatusBar style="dark" translucent backgroundColor="transparent" />
+        <StatusBar style="dark" />
         <View style={styles.fallbackCard}>
           <Text style={styles.fallbackIcon}>📊</Text>
           <Text style={styles.fallbackTitle}>{t.resultUnavailable}</Text>
@@ -73,7 +73,7 @@ export const QuizResultScreen: React.FC<QuizResultScreenProps> = ({
 
   return (
     <View style={styles.container}>
-      <StatusBar style="dark" translucent backgroundColor="transparent" />
+      <StatusBar style="dark" />
 
       {/* Screen Header */}
       <View style={[styles.header, { paddingTop: insets.top + theme.spacing.sm }]}>

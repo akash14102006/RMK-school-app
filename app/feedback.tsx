@@ -28,7 +28,7 @@ export default function FeedbackPage() {
 
   return (
     <View style={styles.container}>
-      <StatusBar style="dark" translucent backgroundColor="transparent" />
+      <StatusBar style="dark" />
 
       <ScrollView
         style={styles.scroll}

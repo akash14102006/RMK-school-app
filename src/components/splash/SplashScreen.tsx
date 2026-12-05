@@ -120,7 +120,7 @@ export const SplashScreen: React.FC<SplashScreenProps> = ({ onBootstrapComplete 
 
   return (
     <View style={styles.container}>
-      <StatusBar style="light" translucent backgroundColor="transparent" />
+      <StatusBar style="light" />
 
       {/* Ambient Science Background */}
       <ScienceBackdrop isReduceMotion={isReduceMotion} />

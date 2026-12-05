@@ -126,7 +126,7 @@ export const MicroLessonDetailScreen: React.FC<MicroLessonDetailScreenProps> = (
 
   return (
     <View style={styles.container}>
-      <StatusBar style="dark" translucent backgroundColor="transparent" />
+      <StatusBar style="dark" />
 
       {/* Top Hero with Sticky Header */}
       <View style={{ paddingTop: Math.max(insets.top, Platform.OS === 'android' ? 24 : 12) }}>

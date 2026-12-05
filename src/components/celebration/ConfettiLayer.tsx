@@ -180,7 +180,7 @@ export const ConfettiLayer: React.FC<ConfettiLayerProps> = ({
 
 const styles = StyleSheet.create({
   container: {
-    ...StyleSheet.absoluteFillObject,
+    ...StyleSheet.absoluteFill,
     zIndex: 999,
     elevation: 999,
   },

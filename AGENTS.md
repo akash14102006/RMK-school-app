@@ -1,5 +1,5 @@
-# Expo SDK 57 (Authoritative Version)
+# Expo SDK 58 (Authoritative Version)
 
-This project runs on Expo SDK 57 (`expo@^57.0.0`).
-Refer to the authoritative Expo SDK 57 documentation at:
-https://docs.expo.dev/versions/v57.0.0/
+This project runs on Expo SDK 58 (`expo@^58.0.0`).
+Refer to the authoritative Expo SDK 58 documentation at:
+https://docs.expo.dev/versions/v58.0.0/
